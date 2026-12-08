@@ -1,0 +1,9 @@
+character_name	character_id	relationship_character_name	relationship_character_id	relationship_type	book	citation	evidence_note
+Penelope	pers284	Telemachus	pers271	Mother-child	4	Odyssey 4.110 (source record rel1)	The supplied relationship data identifies Penelope as Telemachus's mother.
+Odysseus	pers118	Penelope	pers284	Affine	17	Odyssey 17.560 (source record rel2)	The supplied relationship data identifies Odysseus as Penelope's husband; spouse relationship is categorized as Affine.
+Odysseus	pers118	Telemachus	pers271	Father-child	2	Odyssey 2.415 (source record rel3)	The supplied relationship data identifies Odysseus as Telemachus's father.
+Anchialus	pers863	Mentes	pers1083	Father-child	1	Odyssey 1.255 (source record rel4)	The supplied relationship data identifies Anchialus as Mentes's father. The character ID pers863 was matched in the supplied hmtnames.cex file.
+Telemachus	pers271	Mentes	pers1083	Hospitality	1	Odyssey 1.105 (source record rel6)	The source labels Mentes as the guest and Telemachus as the host; the relationship is oriented host-to-guest for the dataset. Mentes is Athena's assumed identity.
+Anchialus	pers863	Odysseus	pers118	Hospitality	1	Odyssey 1.255 (source record rel7)	The source labels Odysseus as the guest and Anchialus as the host; confirm the passage and interpretation in the class edition.
+Ilus	TBD	Odysseus	pers118	Hospitality	1	Odyssey 1.260 (source record rel8)	The source labels Odysseus as the guest and Ilus as the host. Ilus's character ID was not supplied in the relationship record and needs verification.
+Mermerus	pers916	Ilus	TBD	Father-child	1	Odyssey 1.255 (source record rel9)	The supplied relationship data identifies Mermerus as Ilus's father. Verify the character match and Ilus ID before treating this as final.
