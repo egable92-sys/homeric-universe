@@ -1,0 +1,44 @@
+character_name	character_id	relationship_character_name	relationship_character_id	relationship_type	book	citation	evidence_note
+Penelope	pers284	Telemachus	pers271	Mother-child	4	Odyssey 4.110–115	The household is described as mourning Odysseus; Telemachus was left as an infant.
+Odysseus	pers118	Penelope	pers284	Affine	24	Odyssey 24.190–199	Agamemnon praises Penelope as Odysseus's wife.
+Odysseus	pers118	Telemachus	pers271	Father-child	4	Odyssey 4.110–115	Telemachus hears his father described.
+Laertes	pers322	Odysseus	pers118	Father-child	11	Odyssey 11.90–94	Teiresias addresses Odysseus as Laertes's son.
+Anticleia	local-anticleia	Odysseus	pers118	Mother-child	11	Odyssey 11.80–89	Odysseus identifies his mother.
+Autolycus	pers472	Anticleia	local-anticleia	Father-child	11	Odyssey 11.85–89	Anticleia is named as Autolycus's daughter.
+Anticleia	local-anticleia	Ctimene	local-ctimene	Mother-child	15	Odyssey 15.355–369	Eumaeus recalls the youngest daughter of Odysseus's mother.
+Odysseus	pers118	Ctimene	local-ctimene	Full-sibling	15	Odyssey 15.355–369	Shared mother is explicit; shared father is inferred from the household context.
+Laertes	pers322	Anticleia	local-anticleia	Affine	15	Odyssey 15.355–359	Eumaeus recalls Laertes mourning his wife.
+Amphithea	local-amphithea	Anticleia	local-anticleia	Mother-child	19	Odyssey 19.410–419	Amphithea is identified as Odysseus's maternal grandmother.
+Icarius	pers395	Penelope	pers284	Father-child	1	Odyssey 1.325–329	Penelope is called Icarius's daughter.
+Anchialus	local-anchialus	Mentes	pers1083	Father-child	1	Odyssey 1.180–184	Athena introduces herself under Mentes's identity.
+Telemachus	pers271	Mentes	pers1083	Hospitality	1	Odyssey 1.120–145	Telemachus welcomes Athena disguised as Mentes.
+Anchialus	local-anchialus	Odysseus	pers118	Hospitality	1	Odyssey 1.255–264	Mentes recalls Odysseus visiting his father's household.
+Mermerus	local-mermerus	Ilus	local-ilus	Father-child	1	Odyssey 1.255–259	Ilus is named as Mermerus's son.
+Neleus	pers204	Nestor	pers117	Father-child	3	Odyssey 3.75–79	Telemachus addresses Nestor as Neleus's son.
+Nestor	pers117	Pisistratus	pers272	Father-child	3	Odyssey 3.35–39	Pisistratus is identified as Nestor's son.
+Nestor	pers117	Thrasymedes	local-thrasymedes	Father-child	3	Odyssey 3.410–419	Thrasymedes appears among Nestor's sons.
+Pisistratus	pers272	Thrasymedes	local-thrasymedes	Full-sibling	3	Odyssey 3.35–39	The passage calls them brothers; full sibling status is inferred.
+Nestor	pers117	Telemachus	pers271	Hospitality	3	Odyssey 3.30–70	Nestor's household welcomes Telemachus at a feast.
+Pisistratus	pers272	Telemachus	pers271	Hospitality	3	Odyssey 3.35–49	Pisistratus personally seats the visitors and offers food.
+Menelaus	pers119	Telemachus	pers271	Hospitality	4	Odyssey 4.25–65	Menelaus orders the visitors welcomed and fed.
+Menelaus	pers119	Pisistratus	pers272	Hospitality	4	Odyssey 4.25–65	Pisistratus accompanies Telemachus to Sparta.
+Menelaus	pers119	Helen	pers94	Affine	4	Odyssey 4.10–19	The royal household celebrates their children's marriages.
+Helen	pers94	Hermione	pers1160	Mother-child	4	Odyssey 4.10–14	Helen is identified as Hermione's mother.
+Menelaus	pers119	Hermione	pers1160	Father-child	4	Odyssey 4.1–14	Menelaus arranges his daughter's marriage.
+Menelaus	pers119	Megapenthes	pers382	Father-child	4	Odyssey 4.10–14	Megapenthes is named as his son by an enslaved woman.
+Hermione	pers1160	Megapenthes	pers382	Half-sibling	4	Odyssey 4.1–14	They share a father but have different mothers.
+Atreus	pers23	Agamemnon	pers22	Father-child	3	Odyssey 3.155–159	Agamemnon is called son of Atreus.
+Atreus	pers23	Menelaus	pers119	Father-child	4	Odyssey 4.50–54	Menelaus is called son of Atreus.
+Agamemnon	pers22	Clytemnestra	pers29	Affine	3	Odyssey 3.265–269	Nestor describes Agamemnon's wife.
+Agamemnon	pers22	Orestes	pers30	Father-child	3	Odyssey 3.305–309	Orestes returns to avenge his father.
+Alcinous	pers233	Nausicaa	pers573	Father-child	6	Odyssey 6.195–199	Nausicaa identifies her father.
+Nausicaa	pers573	Odysseus	pers118	Hospitality	6	Odyssey 6.190–215	Nausicaa arranges food, clothing and assistance.
+Alcinous	pers233	Odysseus	pers118	Hospitality	7	Odyssey 7.160–179	Alcinous seats and feeds the visitor.
+Alcinous	pers233	Laodamas	pers999	Father-child	7	Odyssey 7.170–174	Laodamas is identified as the king's son.
+Alcinous	pers233	Arete	local-arete	Affine	7	Odyssey 7.65–74	Alcinous marries Arete.
+Nausithous	local-nausithous	Alcinous	pers233	Father-child	7	Odyssey 7.60–64	Athena recounts the royal genealogy.
+Nausithous	local-nausithous	Rhexenor	local-rhexenor	Father-child	7	Odyssey 7.60–64	Rhexenor is another son of Nausithous.
+Rhexenor	local-rhexenor	Arete	local-arete	Father-child	7	Odyssey 7.65–69	Arete is Rhexenor's only daughter.
+Eumaeus	pers1179	Odysseus	pers118	Hospitality	14	Odyssey 14.45–59	Eumaeus welcomes the disguised wanderer.
+Autolycus	pers472	Odysseus	pers118	Hospitality	19	Odyssey 19.410–429	His maternal grandfather welcomes him and prepares a feast.
+Penelope	pers284	Odysseus	pers118	Hospitality	19	Odyssey 19.325–334	Penelope offers care to the stranger without recognizing her husband.
